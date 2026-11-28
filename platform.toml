@@ -1,0 +1,18 @@
+[project]
+name = "job-python-lambda"
+type = "job"
+stack = "python"
+template = "lambda"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/job-python-lambda"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
